@@ -1,0 +1,1 @@
+async function e(e){await new Promise(e=>setTimeout(e,900))}export{e as sendRfq};

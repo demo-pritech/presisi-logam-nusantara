@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://demo-pritech.github.io/presisi-logam-nusantara/sitemap.xml
